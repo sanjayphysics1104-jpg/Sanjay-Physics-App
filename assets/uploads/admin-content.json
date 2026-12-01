@@ -1442,6 +1442,58 @@
   ],
   "questionBanks": [
     {
+      "id": "b_1796115795425_rllu3",
+      "className": "Class 12th",
+      "chapter": "DPP-4 Dual Nature of Matter and Radiation",
+      "title": "DPP-4 Dual Nature of Matter and Radiation",
+      "count": 25,
+      "url": "/assets/uploads/questionBanks/Class-12th/b_1796115795425_rllu3-DPP-4---Dual-Nature-of-Matter-and-Radiation.pdf",
+      "blobKey": "",
+      "fileName": "DPP 4 - Dual Nature of Matter and Radiation.pdf",
+      "fileSize": 660888,
+      "pages": 1,
+      "passwordHash": ""
+    },
+    {
+      "id": "b_1796115758297_le6xz",
+      "className": "Class 12th",
+      "chapter": "DPP-3 Dual Nature of Matter and Radiation",
+      "title": "DPP-3 Dual Nature of Matter and Radiation",
+      "count": 25,
+      "url": "/assets/uploads/questionBanks/Class-12th/b_1796115758297_le6xz-DPP-3-Dual-Nature-of-Matter-and-Radiation-by-Sanjay-Singh.pdf",
+      "blobKey": "",
+      "fileName": "DPP-3 Dual Nature of Matter and Radiation by Sanjay Singh.pdf",
+      "fileSize": 4931164,
+      "pages": 1,
+      "passwordHash": ""
+    },
+    {
+      "id": "b_1796115719345_45xkz",
+      "className": "Class 12th",
+      "chapter": "DPP-2 Dual Nature of Matter and Radiation",
+      "title": "DPP-2 Dual Nature of Matter and Radiation",
+      "count": 25,
+      "url": "/assets/uploads/questionBanks/Class-12th/b_1796115719345_45xkz-DPP-2---Dual-Nature-of-Matter-and-Radiation.pdf",
+      "blobKey": "",
+      "fileName": "DPP 2 — Dual Nature of Matter and Radiation.pdf",
+      "fileSize": 2377515,
+      "pages": 1,
+      "passwordHash": ""
+    },
+    {
+      "id": "b_1796115680743_wrfd0",
+      "className": "Class 12th",
+      "chapter": "DPP-1 Dual Nature of Matter and Radiation",
+      "title": "DPP-1 Dual Nature of Matter and Radiation",
+      "count": 25,
+      "url": "/assets/uploads/questionBanks/Class-12th/b_1796115680743_wrfd0-DPP-1-Dual-Nature-of-Matter-and-Radiation.pdf",
+      "blobKey": "",
+      "fileName": "DPP-1 Dual Nature of Matter and Radiation.pdf",
+      "fileSize": 5111830,
+      "pages": 1,
+      "passwordHash": ""
+    },
+    {
       "id": "b_1795861386012_o1nnp",
       "className": "Class 12th",
       "chapter": "DPP-01- Wave Optics",
